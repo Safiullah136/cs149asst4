@@ -1,0 +1,3 @@
+Briefly describe how a 4D tensor/array is laid out in memory. Why do you think this convention was chosen and how does it leverage hardware?
+
+Ans: 4D tensor is laid in contiguous memory as row-major order: It leverages hardware efficiently for matrix multiplication and other linear algebra operations.
